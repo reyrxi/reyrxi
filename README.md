@@ -31,7 +31,11 @@ Gosto de resolver problemas reais com código limpo, seja num site institucional
 <!-- PROJECTS:START -->
 ## 🚀 Projetos em destaque
 
-> Atualizado automaticamente em 28/11/2026, 04:14 (horário de Brasília)
+> Atualizado automaticamente em 29/11/2026, 03:47 (horário de Brasília)
+
+### [fonoalessandrafigueiredo](https://github.com/reyrxi/fonoalessandrafigueiredo)
+Site da fonoaudióloga Alessandra Figueiredo — Vila da Penha, RJ
+![CSS](https://img.shields.io/badge/-CSS-1572B6?style=flat-square&logoColor=white)
 
 ### [re-tricot-site](https://github.com/reyrxi/re-tricot-site)
 Landing page da Re Tricot (@retricotrj)
